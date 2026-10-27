@@ -75,7 +75,7 @@ En resumen: primero se reconocen sonidos y letras (1–4), luego se trabaja la s
 ### Offline y privacidad infantil
 
 - Todo el contenido y el audio van dentro de la app: se juega sin conexión. Solo hace falta internet para comprar Premium.
-- Sin registro, sin perfiles en la nube, sin publicidad y sin analítica. El progreso se guarda solo en el dispositivo.
+- Sin registro, sin perfiles en la nube, sin publicidad y sin analítica. El progreso se guarda en el dispositivo (y en la copia de seguridad de Android, si está activada).
 - En la sección de seguridad de datos de Google Play figura «No se recogen datos» y «No se comparten datos con terceros».
 
 ### Compra única y control parental
@@ -133,7 +133,7 @@ En resumen: primero se reconocen sonidos y letras (1–4), luego se trabaja la s
 | Pagos | v1.0: Google Play Billing con `react-native-iap` 12 (parcheado) · v1.1: `expo-iap` 6.1.1 (Billing 9.1) |
 | Recordatorio (v1.1) | Módulo nativo propio (Kotlin y Swift), notificación local, sin Firebase |
 | Datos | Almacenamiento local en el dispositivo, sin backend |
-| Calidad | Jest (tests de lógica y de contenido pedagógico; 928 tests en la v1.1) |
+| Calidad | Jest (tests de lógica y de contenido pedagógico; 971 tests en la v1.1) |
 | Builds | EAS Build · R8 activado en la v1.1 |
 | Web | HTML y CSS estáticos en Netlify |
 
@@ -186,7 +186,10 @@ La ficha convierte bien. Lo que falla es **la primera apertura** y, sobre todo, 
 - **Álbum de letras** en Progreso y **prueba gratis del nivel 5** (una partida) para mostrar qué incluye Premium.
 - **Más variedad:** mezcla justa (Fisher-Yates) y memoria de lo ya visto de 30 elementos por nivel durante 7 días.
 - **Petición de valoración** solo detrás de la puerta para adultos.
-- **Técnica:** Expo SDK 57 y React Native 0.86 (Nueva Arquitectura), `expo-audio` con caché, `expo-iap` 6.1.1, R8, pantalla completa de Android 15 (edge-to-edge) y 928 tests.
+- **Niveles Premium que se van abriendo** según avanza el niño: con Premium, cada nivel que aún no toca muestra «Completa el nivel N».
+- **Premium se recupera al reinstalar:** la app consulta a Google Play las compras de la cuenta del dispositivo.
+- **Mejor orden de sonidos y celebraciones.**
+- **Técnica:** Expo SDK 57 y React Native 0.86 (Nueva Arquitectura), `expo-audio` con caché, `expo-iap` 6.1.1, R8, pantalla completa de Android 15 (edge-to-edge) y 971 tests.
 
 ### Métricas pendientes
 
@@ -202,7 +205,7 @@ Se medirán en Play Console cada 2 semanas tras publicar la 1.1 en producción. 
 ## Lo aprendido
 
 - **La privacidad infantil se diseña desde el principio.** Sin cuentas, sin red y sin analítica, la seguridad de datos de la tienda queda en «no se recogen datos» sin tener que justificar excepciones.
-- **Una compra de un solo pago también tiene complejidad.** Integrar Play Billing en Expo pidió un plugin de configuración y un parche de la librería, además de la puerta para adultos.
+- **Una compra de un solo pago también tiene complejidad.** En la 1.0, integrar Play Billing en Expo pidió un plugin de configuración y un parche de la librería, además de la puerta para adultos. En la 1.1, con `expo-iap`, ya no hace falta el parche.
 - **El contenido también se testea.** En una app educativa, un ejercicio mal formado es un fallo tan grave como un error de código; por eso hay tests que revisan los niveles.
 - **Las actualizaciones no pueden borrar el progreso.** Migrar los datos guardados entre versiones es necesario aunque todo viva en el dispositivo.
 - **La variante del idioma importa.** Respetar la fonética del español de España condiciona el audio y la elección de las palabras.
