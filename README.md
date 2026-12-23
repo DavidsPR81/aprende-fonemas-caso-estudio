@@ -4,7 +4,7 @@ Caso práctico sobre **Aprende Fonemas**, una app Android de conciencia fonológ
 
 > **El código fuente es privado.** Este repositorio no contiene código, ilustraciones ni audios de la app. Documenta el producto y las decisiones técnicas que se tomaron para construirlo y publicarlo. Todos los datos que aparecen se pueden contrastar con la ficha de Google Play, la web o el repositorio privado.
 
-![Portada de aprendefonemas.netlify.app](web-portada.png)
+![Inicio de escritorio de aprendefonemas.netlify.app: cabecera con Cómo funciona, Novedades, Así es la app, Niveles, Premium, Más y botón Descargar en Google Play; eyebrow Aprende Fonemas, titular Aprende a leer jugando, botones Disponible en Google Play y Contactar, chips Sin anuncios / Offline / 3–7 años / 7 ejercicios / sesión y un móvil con la mascota estrella](web-portada.png)
 
 ---
 
@@ -123,9 +123,9 @@ En resumen: primero se reconocen sonidos y letras (1–4), luego se trabaja la s
 
 En diciembre de 2026 se revisó su posicionamiento: título y descripción, URL canónica, tarjetas para compartir en redes, datos estructurados que relacionan la web con la app de Google Play y con sus redes, sitemap con sus dos páginas y robots.txt. También se pasaron las imágenes a WebP y se cargan las fuentes sin bloquear el contenido. La web está dada de alta en Google Search Console con su sitemap.
 
-<p align="center"><img src="web-movil.png" alt="Web en móvil" width="280"></p>
+<p align="center"><img src="web-movil.png" alt="Mismo hero en móvil de aprendefonemas.netlify.app: eyebrow Aprende Fonemas, titular Aprende a leer jugando, botones Disponible en Google Play y Contactar, chips Sin anuncios / Offline / 3–7 años / 7 ejercicios / sesión y móvil con la mascota estrella" width="280"></p>
 
-> Las capturas de esta página corresponden al diseño de octubre de 2026, anterior al rediseño de noviembre.
+> Las capturas de esta página corresponden al diseño actual de la web (24 de diciembre de 2026).
 
 ---
 
