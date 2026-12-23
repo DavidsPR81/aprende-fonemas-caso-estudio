@@ -160,7 +160,7 @@ En diciembre de 2026 se revisó su posicionamiento: título y descripción, URL 
 
 ## Versión 1.1: que vuelvan
 
-> **Estado (diciembre de 2026): la versión 1.1 salió a producción en Google Play el 5 de noviembre de 2026.** Versión actual en producción: 1.1.0 (versionCode 23), publicada el 5 de noviembre de 2026.
+> **Estado (diciembre de 2026): en producción en Google Play la versión 1.1.0 (versionCode 23), publicada el 5 de noviembre de 2026.**
 
 ### El problema, con datos: antes y ahora
 
@@ -176,7 +176,7 @@ En diciembre de 2026 se revisó su posicionamiento: título y descripción, URL 
 
 La ficha convertía bien. Lo que fallaba era **la primera apertura** y, sobre todo, **la vuelta**: casi nadie jugaba una segunda semana.
 
-**Ahora.** Datos de Play Console, sección «Tu rendimiento en Play», últimos 6 meses (a 23 de diciembre de 2026) (versión en producción: 1.1.0 (versionCode 23), publicada el 5 de noviembre de 2026):
+**Ahora.** Datos de Play Console, sección «Tu rendimiento en Play», de los últimos 6 meses a 23 de diciembre de 2026 (versión 1.1.0 en producción):
 
 | Dato | Valor |
 |---|---|
@@ -188,7 +188,7 @@ La ficha convertía bien. Lo que fallaba era **la primera apertura** y, sobre to
 
 **Evolución:**
 
-| Indicador | Antes (versión 1.0, oct 2026) | Ahora (últimos 6 meses (a 23 de diciembre de 2026)) |
+| Indicador | Antes (versión 1.0, oct 2026) | Ahora (6 meses a 23 dic 2026) |
 |---|---|---|
 | Instalaciones que llegan a abrir la app | 58 de 96 · **60,4 %** | 274 de 384 · **71,4 %** |
 | Instalan y no abren la app | 38 de 96 · 39,6 % | 110 de 384 · 28,6 % |
