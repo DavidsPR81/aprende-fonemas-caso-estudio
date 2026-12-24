@@ -1,10 +1,10 @@
 # Aprende Fonemas · Caso de estudio
 
-Caso práctico sobre **Aprende Fonemas**, una app Android de conciencia fonológica para niños de 3 a 7 años, publicada en [Google Play](https://play.google.com/store/apps/details?id=com.davidspr81.aprendefonemas), con su web de producto en [aprendefonemas.netlify.app](https://aprendefonemas.netlify.app/).
+**Aprende Fonemas** es una app Android de conciencia fonológica para niños de 3 a 7 años, publicada en [Google Play](https://play.google.com/store/apps/details?id=com.davidspr81.aprendefonemas), con su web de producto en [aprendefonemas.netlify.app](https://aprendefonemas.netlify.app/).
 
-> **El código fuente es privado.** Este repositorio no contiene código, ilustraciones ni audios de la app. Documenta el producto y las decisiones técnicas que se tomaron para construirlo y publicarlo. Todos los datos que aparecen se pueden contrastar con la ficha de Google Play, la web o el repositorio privado.
+> **El código fuente es privado.** En este repositorio no hay código, ilustraciones ni audios de la app. Aquí cuento cómo es el producto y qué decisiones técnicas tomé para construirlo y publicarlo. Todos los datos que aparecen se pueden contrastar con la ficha de Google Play, la web o el repositorio privado.
 
-![Inicio de escritorio de aprendefonemas.netlify.app: cabecera con Cómo funciona, Novedades, Así es la app, Niveles, Premium, Más y botón Descargar en Google Play; eyebrow Aprende Fonemas, titular Aprende a leer jugando, botones Disponible en Google Play y Contactar, chips Sin anuncios / Offline / 3–7 años / 7 ejercicios / sesión y un móvil con la mascota estrella](web-portada.png)
+![Portada de la web de Aprende Fonemas en escritorio](web-portada.png)
 
 ---
 
@@ -18,7 +18,7 @@ Caso práctico sobre **Aprende Fonemas**, una app Android de conciencia fonológ
 6. [Stack](#stack)
 7. [Resultados verificables](#resultados-verificables)
 8. [Versión 1.1: que vuelvan](#versión-11-que-vuelvan)
-9. [Lo aprendido](#lo-aprendido)
+9. [Lo que me llevo de este proyecto](#lo-que-me-llevo-de-este-proyecto)
 10. [Autor](#autor)
 
 ---
@@ -29,27 +29,27 @@ Aprende Fonemas ayuda a niños de 3 a 7 años a trabajar la conciencia fonológi
 
 - **Para quién:** familias, docentes de educación infantil y logopedas (como apoyo lúdico, sin sustituir la intervención profesional).
 - **Cómo se usa:** sesiones de unos 5 minutos (7 ejercicios), consignas habladas, tarjetas grandes y hasta 3 estrellas por nivel. Hay una pantalla de progreso pensada para el adulto.
-- **Idioma:** español de España, con sus particularidades fonéticas: /θ/ (ceceo), B y V con el mismo sonido y H muda.
-- **Modelo:** freemium. Niveles 1–4 gratis con 10 letras (A, E, I, O, U, P, M, L, S, T). Una compra única de 3,99 € desbloquea las 27 letras del abecedario (RAE) y los niveles 5–12. Sin suscripción y sin anuncios.
+- **Idioma:** español de España, con sus particularidades fonéticas: /θ/ (la "z" y la "c" ante e/i), B y V con el mismo sonido y H muda.
+- **Modelo:** freemium. Los niveles 1–4 son gratis, con 10 letras (A, E, I, O, U, P, M, L, S, T). Una compra única de 3,99 € desbloquea las 27 letras del abecedario (RAE) y los niveles 5–12. Sin suscripción y sin anuncios.
 
 ---
 
 ## Punto de partida
 
-Las apps infantiles de lectura suelen compartir varios problemas:
+Cuando empecé a mirar las apps infantiles de lectura, vi que muchas repetían los mismos problemas:
 
 - **Publicidad y compras insistentes** dentro de la experiencia del niño.
 - **Registro de cuentas y datos en la nube**, algo delicado cuando el usuario es menor.
 - **Necesidad de conexión** para jugar, lo que complica su uso en el aula.
 - **Contenido pensado para otras variantes del español**, que no respeta la pronunciación peninsular.
 
-El objetivo fue una app que funcione sin conexión, no recoja datos, tenga un precio claro y trabaje la fonología del español de España de forma progresiva.
+Por eso quise hacer una app que funcionara sin conexión, que no recogiera datos, que tuviera un precio claro y que trabajara la fonología del español de España de forma progresiva.
 
 ---
 
 ## Enfoque pedagógico
 
-Los 12 niveles van del sonido aislado a la frase, aumentando la dificultad paso a paso:
+Diseñé los 12 niveles para ir del sonido aislado a la frase, aumentando la dificultad paso a paso:
 
 | Nivel | Ejercicio | Acceso |
 |------:|-----------|--------|
@@ -66,7 +66,7 @@ Los 12 niveles van del sonido aislado a la frase, aumentando la dificultad paso 
 | 11 | ¿Qué letra falta en medio? | Premium |
 | 12 | Lee la frase y elige el dibujo | Premium |
 
-En resumen: primero se reconocen sonidos y letras (1–4), luego se trabaja la sílaba y la rima (5–8), después la fusión y la posición de los fonemas dentro de la palabra (9–11) y, al final, la lectura de frases sencillas (12). El mecanismo es siempre el mismo: **escucha, elige y gana estrellas**, así el niño no tiene que aprender reglas nuevas en cada nivel.
+La progresión va así: primero se reconocen sonidos y letras (1–4), luego se trabaja la sílaba y la rima (5–8), después la fusión y la posición de los fonemas dentro de la palabra (9–11) y, al final, la lectura de frases sencillas (12). En todos los niveles el mecanismo es el mismo: **escucha, elige y gana estrellas**, para que el niño no tenga que aprender reglas nuevas en cada nivel.
 
 ---
 
@@ -74,38 +74,38 @@ En resumen: primero se reconocen sonidos y letras (1–4), luego se trabaja la s
 
 ### Offline y privacidad infantil
 
-- Todo el contenido y el audio van dentro de la app: se juega sin conexión. Solo hace falta internet para comprar Premium.
+- Metí todo el contenido y el audio dentro de la app, así que se juega sin conexión. Solo hace falta internet para comprar Premium.
 - Sin registro, sin perfiles en la nube, sin publicidad y sin analítica. El progreso se guarda en el dispositivo (y en la copia de seguridad de Android, si está activada).
 - En la sección de seguridad de datos de Google Play figura «No se recogen datos» y «No se comparten datos con terceros».
 
 ### Compra única y control parental
 
-- Un único producto de compra (`premium_unlock`), sin suscripciones, integrado con Google Play Billing.
+- Integré Google Play Billing con un único producto de compra, sin suscripciones: una compra única para desbloquear Premium.
 - Antes de iniciar la compra aparece una **puerta para adultos**, para que el niño no llegue al pago por accidente.
-- En la versión 1.0 la integración de pagos usaba `react-native-iap` 12 con un parche propio y un plugin de configuración de Expo para el permiso de facturación de Play. En la 1.1 se sustituye por `expo-iap` 6.1.1 (Google Play Billing 9.1), sin parches.
+- En la versión 1.0 la integración de pagos usaba `react-native-iap` 12 con un parche propio y un plugin de configuración de Expo para el permiso de facturación de Play. En la 1.1 la cambié por `expo-iap` 6.1.1 (Google Play Billing 9.1), sin parches.
 - La lógica de Premium y la distribución de las pantallas Premium tienen pruebas automatizadas propias.
 
 ### Cumplimiento de la Política de Familias de Google Play
 
 - La ficha de Google Play muestra el **compromiso con el cumplimiento de la Política de Familias de Play**.
-- Las decisiones anteriores (sin anuncios, sin datos, puerta para adultos) son las que hacen posible ese encaje en una app dirigida a menores.
+- Las decisiones anteriores (sin anuncios, sin datos, puerta para adultos) son las que permiten que la app encaje en esa política, al estar dirigida a menores.
 
 ### Calidad del contenido con tests
 
-- Los tests con Jest no solo comprueban código: revisan la **calidad del contenido pedagógico** (que los ejercicios de cada nivel estén bien formados y sean coherentes con lo que pide el nivel).
-- Hay además pruebas del núcleo de la app, del servicio de Premium, de la disposición de las pantallas Premium y de la migración del progreso guardado entre versiones, para que una actualización no borre los avances del niño.
+- Con Jest no solo compruebo el código: también reviso la **calidad del contenido pedagógico** (que los ejercicios de cada nivel estén bien formados y sean coherentes con lo que pide el nivel).
+- También tengo pruebas del núcleo de la app, del servicio de Premium, de la disposición de las pantallas Premium y de la migración del progreso guardado entre versiones, para que una actualización no borre los avances del niño.
 
 ### Audio
 
 - La app se basa en escuchar antes de tocar: un botón grande reproduce el sonido, la palabra o la frase, y después el niño elige.
-- Los fonemas aislados están pensados para el español de España (/θ/, B=V, H muda).
+- Preparé los fonemas aislados para el español de España (/θ/, B=V, H muda).
 - Los audios y las ilustraciones son contenido propio del producto y no se publican.
 
 ### Builds y publicación
 
-- Builds de Android generadas con **EAS Build** (Expo Application Services).
-- Publicada en Google Play con soporte para móvil y tablet, en vertical y horizontal.
-- Política de privacidad pública, enlazada desde la ficha de la tienda.
+- Genero las builds de Android con **EAS Build** (Expo Application Services).
+- La publiqué en Google Play con soporte para móvil y tablet, en vertical y horizontal.
+- La política de privacidad es pública y está enlazada desde la ficha de la tienda.
 
 ---
 
@@ -121,9 +121,9 @@ En resumen: primero se reconocen sonidos y letras (1–4), luego se trabaja la s
 - aloja la [política de privacidad](https://aprendefonemas.netlify.app/privacidad) que exige Google Play;
 - enlaza a la ficha de Google Play, al contacto (aprendefonemas@gmail.com) y a las redes sociales de la marca.
 
-En diciembre de 2026 se revisó su posicionamiento: título y descripción, URL canónica, tarjetas para compartir en redes, datos estructurados que relacionan la web con la app de Google Play y con sus redes, sitemap con sus dos páginas y robots.txt. También se pasaron las imágenes a WebP y se cargan las fuentes sin bloquear el contenido. La web está dada de alta en Google Search Console con su sitemap.
+En diciembre de 2026 revisé su posicionamiento: título y descripción, URL canónica, tarjetas para compartir en redes, datos estructurados que relacionan la web con la app de Google Play y con sus redes, sitemap con sus dos páginas y robots.txt. También pasé las imágenes a WebP y configuré las fuentes para que se carguen sin bloquear el contenido. Di de alta la web en Google Search Console con su sitemap.
 
-<p align="center"><img src="web-movil.png" alt="Mismo hero en móvil de aprendefonemas.netlify.app: eyebrow Aprende Fonemas, titular Aprende a leer jugando, botones Disponible en Google Play y Contactar, chips Sin anuncios / Offline / 3–7 años / 7 ejercicios / sesión y móvil con la mascota estrella" width="280"></p>
+<p align="center"><img src="web-movil.png" alt="Portada de la web de Aprende Fonemas en móvil" width="280"></p>
 
 > Las capturas de esta página corresponden al diseño actual de la web (24 de diciembre de 2026).
 
@@ -154,13 +154,12 @@ En diciembre de 2026 se revisó su posicionamiento: título y descripción, URL 
 - **Web de producto** rediseñada en noviembre de 2026, con las novedades de la 1.1, y revisada para buscadores en diciembre de 2026.
 - **Web de producto y política de privacidad** públicas en Netlify.
 - **Batería de tests** con Jest que incluye la validación del contenido pedagógico.
-- Según el historial de git, la versión pública de revisión del código se preparó el 10 de septiembre de 2026; el desarrollo anterior está en un repositorio privado.
 
 ---
 
 ## Versión 1.1: que vuelvan
 
-> **Estado (diciembre de 2026): en producción en Google Play la versión 1.1.0 (versionCode 23), publicada el 5 de noviembre de 2026.**
+> **Estado (diciembre de 2026): la versión 1.1.0 está en producción en Google Play desde el 5 de noviembre de 2026.**
 
 ### El problema, con datos: antes y ahora
 
@@ -199,18 +198,18 @@ La ficha convertía bien. Lo que fallaba era **la primera apertura** y, sobre to
 - **La vuelta mejora con claridad:** la retención a 7 días pasa de 1 a 26 dispositivos, y los dispositivos activos al mes pasan de 56 a 142 (unas 2,5 veces más).
 - **Todavía hay margen:** casi 3 de cada 10 instalaciones siguen sin llegar a abrir la app, y la retención a 7 días sigue siendo baja respecto a las adquisiciones.
 
-> **Cómo leer estas cifras.** Los datos actuales de Play Console cuentan **dispositivos**. Las «impresiones en la ficha» de octubre y las «impresiones de dispositivos» actuales no son la misma métrica, así que no se comparan entre sí ni se calcula con ellas una conversión. La ventana actual de 6 meses se solapa con la línea base de 90 días de octubre (incluye julio–octubre), así que la comparación es indicativa. Por eso la comparación se limita a proporciones dentro de cada periodo (primeros accesos sobre adquisiciones) y a los valores de uso y retención.
+> **Cómo leer estas cifras.** Los datos actuales de Play Console cuentan **dispositivos**. Las «impresiones en la ficha» de octubre y las «impresiones de dispositivos» actuales no son la misma métrica, así que no las comparo entre sí ni calculo con ellas una conversión. La ventana actual de 6 meses se solapa con la línea base de 90 días de octubre (incluye julio–octubre), así que la comparación es indicativa. Por eso comparo solo proporciones dentro de cada periodo (primeros accesos sobre adquisiciones) y los valores de uso y retención.
 
 ### Decisiones
 
-Las decisiones de partida de la versión 1.1 siguen vigentes, y después de octubre se llevaron a la práctica en la app, en la web y en las redes.
+Las decisiones con las que empecé la versión 1.1 siguen vigentes, y después de octubre las llevé a la práctica en la app, en la web y en las redes.
 
-- **Retención antes que captación.** En octubre la ficha convertía bien y el problema estaba en la primera apertura y en la vuelta. Por eso la 1.1 se centró en abrir la app, empezar rápido y volver al día siguiente, en lugar de buscar más instalaciones.
-- **Sin anuncios y sin datos, también ahora.** Nada de analítica ni de SDK de terceros para medir: las métricas salen solo de Play Console. La sección de seguridad de datos sigue en «no se recogen datos».
-- **Recordatorio local sin Firebase.** Un aviso push habitual necesita Firebase Cloud Messaging y un servicio externo, que encaja mal con la Política de Familias y con «no se recogen datos». Se hizo un módulo nativo propio que programa el aviso en el propio móvil: sin servidores, sin internet y sin alarmas exactas. Es opcional, viene apagado y lo activa un adulto; los únicos permisos nuevos son `POST_NOTIFICATIONS` y `RECEIVE_BOOT_COMPLETED`.
-- **Motivar sin castigar.** La racha se cuenta como «semana de la estrella»: un día sin jugar no muestra nada negativo.
-- **Una web a la altura de la app.** En noviembre de 2026 se rediseñó la web con un aspecto más cercano al de la app y se añadieron las novedades de la 1.1, capturas de la app y un vídeo demo, para que familias y docentes vean cómo se juega antes de instalarla.
-- **Que la web y las redes se encuentren.** En diciembre de 2026 se revisó el posicionamiento de la web (metadatos, datos estructurados que la relacionan con la app de Google Play y con sus redes, sitemap) y se añadieron en el pie los enlaces a Facebook, Instagram, TikTok y YouTube. Así la web lleva a las redes y las redes pueden llevar a la web.
+- **Retención antes que captación.** En octubre la ficha convertía bien y el problema estaba en la primera apertura y en la vuelta. Por eso centré la 1.1 en abrir la app, empezar rápido y volver al día siguiente, en lugar de buscar más instalaciones.
+- **Sin anuncios y sin datos, también ahora.** No añadí analítica ni SDK de terceros para medir: las métricas salen solo de Play Console. La sección de seguridad de datos sigue en «no se recogen datos».
+- **Recordatorio local sin Firebase.** Un aviso push habitual necesita Firebase Cloud Messaging y un servicio externo, que encaja mal con la Política de Familias y con «no se recogen datos». Escribí un módulo nativo propio que programa el aviso en el propio móvil: sin servidores, sin internet y sin alarmas exactas. Es opcional, viene apagado y lo activa un adulto; solo añade los permisos de notificaciones y de reprogramar el aviso al reiniciar el móvil.
+- **Motivar sin castigar.** Conté la racha como «semana de la estrella»: un día sin jugar no muestra nada negativo.
+- **Una web a la altura de la app.** En noviembre de 2026 rediseñé la web con un aspecto más cercano al de la app y añadí las novedades de la 1.1, capturas de la app y un vídeo demo, para que familias y docentes vean cómo se juega antes de instalarla.
+- **Que la web y las redes se encuentren.** En diciembre de 2026 revisé el posicionamiento de la web (metadatos, datos estructurados que la relacionan con la app de Google Play y con sus redes, sitemap) y añadí en el pie los enlaces a Facebook, Instagram, TikTok y YouTube. Así la web lleva a las redes y las redes pueden llevar a la web.
 
 ### Lo implementado
 
@@ -229,7 +228,7 @@ Las decisiones de partida de la versión 1.1 siguen vigentes, y después de octu
 
 ### Seguimiento de métricas
 
-Los datos de «El problema, con datos: antes y ahora» son la primera comparación tras la versión 1.1. El seguimiento continúa en Play Console:
+Los datos de «El problema, con datos: antes y ahora» son la primera comparación tras la versión 1.1. Sigo el seguimiento en Play Console con estos indicadores:
 
 - porcentaje de instalaciones que llegan a abrir la app;
 - retención a 7 días;
@@ -238,16 +237,14 @@ Los datos de «El problema, con datos: antes y ahora» son la primera comparaci�
 
 ---
 
-## Lo aprendido
+## Lo que me llevo de este proyecto
 
-- **La privacidad infantil se diseña desde el principio.** Sin cuentas, sin red y sin analítica, la seguridad de datos de la tienda queda en «no se recogen datos» sin tener que justificar excepciones.
-- **Una compra de un solo pago también tiene complejidad.** En la 1.0, integrar Play Billing en Expo pidió un plugin de configuración y un parche de la librería, además de la puerta para adultos. En la 1.1, con `expo-iap`, ya no hace falta el parche.
-- **El contenido también se testea.** En una app educativa, un ejercicio mal formado es un fallo tan grave como un error de código; por eso hay tests que revisan los niveles.
-- **Las actualizaciones no pueden borrar el progreso.** Migrar los datos guardados entre versiones es necesario aunque todo viva en el dispositivo.
-- **La variante del idioma importa.** Respetar la fonética del español de España condiciona el audio y la elección de las palabras.
-- **La web es parte del producto.** Explica el modelo con claridad y cumple el requisito de política de privacidad de la tienda.
-- **Publicar no es el final.** Los datos de Play Console mostraron que el problema no era la ficha sino la vuelta; la 1.1 nace de ahí.
-- **Respetar la privacidad también limita las herramientas.** Un recordatorio sin Firebase obligó a escribir un módulo nativo pequeño, pero mantiene la app sin datos y sin servicios externos.
+- Decidí desde el principio que la app no tendría cuentas, ni conexión necesaria, ni analítica. Así, en la sección de seguridad de datos de la tienda figura «no se recogen datos» sin tener que justificar excepciones.
+- En la 1.0, integrar Play Billing en Expo me obligó a escribir un plugin de configuración y un parche de la librería, además de la puerta para adultos. En la 1.1 pasé a `expo-iap` y ya no necesito el parche.
+- Escribí tests que revisan los ejercicios de cada nivel, porque en una app educativa un ejercicio mal formado es un fallo tan grave como un error de código.
+- Añadí pruebas de la migración del progreso guardado para que una actualización no borre los avances, aunque los datos vivan solo en el dispositivo.
+- Para el recordatorio no quise usar Firebase, así que escribí un módulo nativo pequeño que programa el aviso en el móvil. La app sigue sin recoger datos y sin servicios externos.
+- Cuando miré los datos de Play Console vi que el problema no estaba en la ficha, sino en que los niños no volvían a jugar. De ahí salió la versión 1.1.
 
 ---
 
