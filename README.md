@@ -94,7 +94,7 @@ En la 1.0 tuve que mantener un parche para la integración de Play Billing. En l
 
 La 1.2.0 está subida a Play Console como Android `versionCode 25`. Play todavía muestra dos recomendaciones: llamadas obsoletas de barras del sistema dentro de React Native y Material, y optimización R8 asociada a AGP 9. Aunque la configuración activa minificación y reducción de recursos, el aviso sigue ahí; edge-to-edge tampoco elimina las llamadas de las dependencias.
 
-Dejé esas dos tareas como requisito para cerrar `versionCode 26`. La guía está en el [repositorio privado](https://github.com/DavidsPR81/aprende-fonemas/blob/feature/v1.2.0-extras/AprendeFonemasApp/docs/GUIA_MEJORAS.md). Daré el trabajo por cerrado cuando el AAB de prueba ya no muestre esos avisos en Play Console.
+Dejé esas dos tareas como requisito para cerrar `versionCode 26`. La guía está en el [repositorio privado](https://github.com/DavidsPR81/aprende-fonemas/blob/main/AprendeFonemasApp/docs/GUIA_MEJORAS.md). Daré el trabajo por cerrado cuando el AAB de prueba ya no muestre esos avisos en Play Console.
 
 ## La web
 
