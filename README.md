@@ -18,8 +18,9 @@
 6. [Stack](#stack)
 7. [Resultados verificables](#resultados-verificables)
 8. [Versión 1.1: que vuelvan](#versión-11-que-vuelvan)
-9. [Lo que me llevo de este proyecto](#lo-que-me-llevo-de-este-proyecto)
-10. [Autor](#autor)
+9. [Versión 1.2: practicar de más formas](#versión-12-practicar-de-más-formas)
+10. [Lo que me llevo de este proyecto](#lo-que-me-llevo-de-este-proyecto)
+11. [Autor](#autor)
 
 ---
 
@@ -30,7 +31,7 @@ Aprende Fonemas ayuda a niños de 3 a 7 años a trabajar la conciencia fonológi
 - **Para quién:** familias, docentes de educación infantil y logopedas (como apoyo lúdico, sin sustituir la intervención profesional).
 - **Cómo se usa:** sesiones de unos 5 minutos (7 ejercicios), consignas habladas, tarjetas grandes y hasta 3 estrellas por nivel. Hay una pantalla de progreso pensada para el adulto.
 - **Idioma:** español de España, con sus particularidades fonéticas: /θ/ (la "z" y la "c" ante e/i), B y V con el mismo sonido y H muda.
-- **Modelo:** freemium. Los niveles 1–4 son gratis, con 10 letras (A, E, I, O, U, P, M, L, S, T). Una compra única de 3,99 € desbloquea las 27 letras del abecedario (RAE) y los niveles 5–12. Sin suscripción y sin anuncios.
+- **Modelo:** freemium. Los niveles 1–4 son gratis, con 10 letras (A, E, I, O, U, P, M, L, S, T). Una compra única de 2,99 € desbloquea las 27 letras del abecedario (RAE) y los niveles 5–12. Sin suscripción y sin anuncios.
 
 ---
 
@@ -114,7 +115,7 @@ La progresión va así: primero se reconocen sonidos y letras (1–4), luego se 
 [aprendefonemas.netlify.app](https://aprendefonemas.netlify.app/) es una web estática alojada en Netlify que:
 
 - explica qué es la app, cómo funciona (escucha, elige, gana estrellas) y para quién es (familias, docentes, logopedas);
-- presenta las novedades de la versión 1.1 en la sección «Novedades»;
+- presenta las novedades de la versión 1.1 y los extras de la 1.2.0 en la sección «Novedades»;
 - muestra la app con capturas («Así es la app») y un vídeo demo («Mírala en acción»);
 - muestra los 12 niveles y qué incluye Premium, con el precio claro;
 - responde preguntas frecuentes (conexión, datos del niño, edad);
@@ -150,7 +151,7 @@ En diciembre de 2026 revisé su posicionamiento: título y descripción, URL can
 - **Publicada en Google Play** como app con compras integradas; la versión 1.1 salió a producción el 5 de noviembre de 2026.
 - **Seguridad de datos en Google Play:** no se recogen datos y no se comparten con terceros.
 - **Compromiso con la Política de Familias de Play** visible en la ficha.
-- **12 niveles** completos, 4 gratuitos y 8 Premium, con una compra única de 3,99 €.
+- **12 niveles** completos, 4 gratuitos y 8 Premium, con una compra única de 2,99 €.
 - **Web de producto** rediseñada en noviembre de 2026, con las novedades de la 1.1, y revisada para buscadores en diciembre de 2026.
 - **Web de producto y política de privacidad** públicas en Netlify.
 - **Batería de tests** con Jest que incluye la validación del contenido pedagógico.
@@ -236,6 +237,17 @@ Los datos de «El problema, con datos: antes y ahora» son la primera comparaci�
 - compras de Premium (todavía sin datos publicados en este caso de estudio).
 
 ---
+
+## Versión 1.2: practicar de más formas
+
+En la 1.2.0 amplié la práctica más allá de los doce niveles. Añadí formatos que el niño puede repetir a su ritmo y propuestas para seguir jugando en casa con un adulto.
+
+- **Memory de letras:** emparejar letras y dibujos, con varios tamaños de partida.
+- **Pizarra de trazo:** recorrer con el dedo las 27 letras del abecedario.
+- **Letra del día:** escuchar un fonema, relacionarlo con una palabra y buscar en casa otra que empiece igual.
+- **Reto sin pantalla:** una idea breve para jugar oralmente en familia con objetos cotidianos.
+- **Álbum explorable:** las 27 letras y sus dibujos están disponibles; el progreso marca las letras practicadas.
+- **Premium:** el pago único queda en 2,99 €.
 
 ## Lo que me llevo de este proyecto
 
