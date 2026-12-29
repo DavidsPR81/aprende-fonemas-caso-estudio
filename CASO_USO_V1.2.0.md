@@ -1,6 +1,6 @@
 # Caso de uso — Aprende Fonemas 1.2.0
 
-**Estado documentado:** versión 1.2.0 subida a Play Console, Android `versionCode 25`. Este caso describe la funcionalidad incluida; las recomendaciones técnicas que Play Console aún muestra para Android se registran como trabajo obligatorio de la versión siguiente (`versionCode 26`) en [guía de mejoras del repositorio privado](https://github.com/DavidsPR81/aprende-fonemas/blob/main/AprendeFonemasApp/docs/GUIA_MEJORAS.md).
+**Estado documentado:** versión 1.2.0 subida a Play Console, Android `versionCode 25`. Este caso describe la funcionalidad incluida; las recomendaciones técnicas que Play Console aún muestra para Android se registran como trabajo obligatorio de la versión siguiente (`versionCode 26`) en [guía de mejoras del repositorio privado](https://github.com/DavidsPR81/aprende-fonemas/blob/feature/v1.2.0-extras/AprendeFonemasApp/docs/GUIA_MEJORAS.md).
 
 ## Objetivo
 
