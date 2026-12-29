@@ -57,13 +57,20 @@ El **Reto sin pantalla** es una propuesta integrada en **Letra del día**, no un
 
 ### Capturas de la app
 
-Capturas de referencia incluidas en el repositorio del proyecto:
+Capturas reales de la app, guardadas a **1080 × 1920 px**. La vista se ajusta al mismo ancho; al abrir cada imagen se conserva el PNG original.
 
-![Inicio de Aprende Fonemas con el acceso a Minijuegos](capturas/08_inicio_minijuegos_v1.2.png)
-
-![Hub con los cuatro minijuegos de Aprende Fonemas](capturas/09_hub_minijuegos_v1.2.png)
-
-Las capturas muestran pantallas de la app; no son mockups. Para el repositorio público del caso de estudio se incluyen copias dentro de `capturas/`.
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <a href="capturas/08_inicio_minijuegos_v1.2.png"><img src="capturas/08_inicio_minijuegos_v1.2.png" alt="Inicio con el nuevo acceso a Minijuegos" width="260"></a>
+      <br><sub><strong>Inicio</strong><br>Acceso nuevo a Minijuegos</sub>
+    </td>
+    <td align="center" valign="top">
+      <a href="capturas/09_hub_minijuegos_v1.2.png"><img src="capturas/09_hub_minijuegos_v1.2.png" alt="Hub con cuatro minijuegos" width="260"></a>
+      <br><sub><strong>Minijuegos</strong><br>Abecedario · Pizarra · Memoria · Letra del día</sub>
+    </td>
+  </tr>
+</table>
 
 ## Alcance funcional documentado
 
