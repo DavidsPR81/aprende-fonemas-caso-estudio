@@ -1,143 +1,121 @@
 # Aprende Fonemas · Caso de estudio
 
-**Producto Android para practicar conciencia fonológica jugando.** Diseñado y desarrollado por David Pérez Rodríguez para niños de 3 a 7 años y las personas adultas que los acompañan.
+Hice **Aprende Fonemas** para que niños de 3 a 7 años practiquen los sonidos del español antes de aprender a leer. Quería que pudieran jugar con consignas habladas y dibujos claros, sin anuncios ni cuentas, y que una partida corta también tuviera sentido para la familia o el aula.
 
-[Google Play](https://play.google.com/store/apps/details?id=com.davidspr81.aprendefonemas) · [Web del producto](https://aprendefonemas.netlify.app/) · [Política de privacidad](https://aprendefonemas.netlify.app/privacidad) · [Caso de uso 1.2.0](CASO_USO_V1.2.0.md)
+[Google Play](https://play.google.com/store/apps/details?id=com.davidspr81.aprendefonemas) · [Web](https://aprendefonemas.netlify.app/) · [Política de privacidad](https://aprendefonemas.netlify.app/privacidad) · [Caso de uso de 1.2.0](CASO_USO_V1.2.0.md)
 
-> El código, los audios y las ilustraciones de la app se mantienen en el [repositorio privado](https://github.com/DavidsPR81/aprende-fonemas). Este repositorio público documenta el producto, las decisiones de diseño y su evolución.
+El código de la app está en mi [repositorio privado](https://github.com/DavidsPR81/aprende-fonemas). Aquí cuento cómo fui construyendo el producto y qué aprendí; no publico el código, los audios ni las ilustraciones.
 
-## Ficha del producto
+## Qué hice
 
-| | |
-|---|---|
-| **Público** | Niños de 3–7 años; familias, docentes y logopedas como apoyo lúdico |
-| **Plataforma** | Android · móvil y tablet · orientación vertical y horizontal |
-| **Recorrido** | 12 niveles progresivos · 7 ejercicios por sesión · unos 5 minutos |
-| **Idiomas y pronunciación** | Español de España: /θ/, B y V con el mismo sonido, H muda |
-| **Privacidad** | Sin cuenta, anuncios, analítica ni conexión necesaria para jugar |
-| **Modelo** | Niveles 1–4 y minijuegos gratis; niveles 5–12 mediante compra única Premium |
-| **Estado de 1.2.0** | Subida a Play Console como Android `versionCode 25` |
+La app tiene doce niveles que van desde reconocer sonidos y letras hasta leer frases sencillas. Cada partida dura unos cinco minutos y reúne siete ejercicios. El niño escucha, elige y recibe una respuesta amable; no necesita aprender una mecánica distinta en cada nivel.
 
-## La experiencia
-
-### Recorrido por niveles
-
-| Niveles | Aprendizaje | Acceso |
+| Niveles | Contenido | Acceso |
 |---|---|---|
-| 1–4 | Reconocer letras, dibujos y palabras; identificar el sonido inicial | Gratis |
-| 5–8 | Contar sílabas, encontrar la sílaba inicial, identificar la letra final y rimar | Premium; el nivel 5 ofrece una partida de prueba |
-| 9–12 | Unir sonidos, completar letras y leer frases sencillas | Premium |
+| 1–4 | Sonidos, letras, dibujos, palabras y sonido inicial | Gratis |
+| 5–8 | Sílabas, letra final y rimas | Premium; el nivel 5 se puede probar una vez gratis |
+| 9–12 | Unir sonidos, completar letras y leer frases | Premium |
 
-La mecánica se mantiene estable: el niño escucha una consigna, elige una respuesta y recibe feedback positivo. Las actividades de práctica libre amplían ese recorrido sin sustituir los niveles.
+Elegí el español de España desde el principio: trabajo /θ/, B y V como el mismo sonido y H muda. Quería que los ejemplos y audios encajaran con la pronunciación que oye el niño.
 
-### Cuatro minijuegos
+## Más formas de practicar en la versión 1.2
 
-- **Abecedario:** explora las 27 letras, sus sonidos, dibujos y palabras con sílabas de colores.
-- **Pizarra de trazo:** practica letras mayúsculas y minúsculas con el dedo, sin puntuación.
-- **Memoria de letras:** empareja letras con dibujos y escucha el sonido asociado.
-- **Letra del día:** escucha una letra, conoce una palabra y busca otra que empiece por ella. Dentro de esta actividad hay un **Reto sin pantalla** para jugar en familia; no es un quinto acceso del menú.
+En la 1.2 añadí cuatro accesos independientes a Minijuegos. La idea era que el niño pudiera practicar a su ritmo además de seguir los niveles:
 
-La app también incorpora Partida de hoy, semana de la estrella, tutorial ilustrado, primer ejercicio guiado, guía para familias, álbum de letras y recordatorio local opcional.
+- **Abecedario:** 27 letras, sus sonidos, dibujos y palabras con sílabas de colores.
+- **Pizarra de trazo:** letras mayúsculas y minúsculas para recorrer con el dedo, sin puntuación.
+- **Memoria de letras:** parejas de letra y dibujo, con el sonido asociado.
+- **Letra del día:** una letra, una palabra y una invitación a buscar otro ejemplo en casa. Dentro de esta actividad está el **Reto sin pantalla**, para jugar con objetos cotidianos sin usar el móvil. No es un quinto acceso del menú.
 
-## Capturas de la versión 1.2.0
+También incorporé el Álbum explorable con las 27 letras. El progreso marca cuáles ha practicado el niño. En la 1.1 había añadido Partida de hoy, semana de la estrella, tutorial con dibujos, primer ejercicio guiado, guía para familias, prueba del nivel 5 y recordatorio local opcional.
 
-Las capturas originales tienen **1080 × 1920 px**. Se muestran al mismo ancho para facilitar la comparación; al abrir cada imagen se conserva el PNG original.
+## Capturas de la app
+
+Estas dos capturas muestran los cambios de 1.2.0. Los PNG se conservan a **1080 × 1920 px**; los presento al mismo ancho para que se compare Inicio con el hub de Minijuegos.
 
 <table>
   <tr>
     <td align="center" valign="top">
-      <a href="capturas/08_inicio_minijuegos_v1.2.png"><img src="capturas/08_inicio_minijuegos_v1.2.png" alt="Inicio de la app con el nuevo acceso a Minijuegos" width="260"></a>
-      <br><sub><strong>Inicio</strong><br>Acceso visible a Minijuegos</sub>
+      <a href="capturas/08_inicio_minijuegos_v1.2.png"><img src="capturas/08_inicio_minijuegos_v1.2.png" alt="Inicio con el nuevo acceso a Minijuegos" width="260"></a>
+      <br><sub><strong>Inicio</strong><br>El nuevo acceso a Minijuegos</sub>
     </td>
     <td align="center" valign="top">
-      <a href="capturas/09_hub_minijuegos_v1.2.png"><img src="capturas/09_hub_minijuegos_v1.2.png" alt="Pantalla Minijuegos con los cuatro accesos" width="260"></a>
+      <a href="capturas/09_hub_minijuegos_v1.2.png"><img src="capturas/09_hub_minijuegos_v1.2.png" alt="Hub con cuatro minijuegos" width="260"></a>
       <br><sub><strong>Minijuegos</strong><br>Abecedario · Pizarra · Memoria · Letra del día</sub>
     </td>
   </tr>
 </table>
 
-La [web de producto](https://aprendefonemas.netlify.app/) también incluye capturas y una demo de la app.
+El [caso de uso de la 1.2.0](CASO_USO_V1.2.0.md) describe el recorrido completo y qué hace cada actividad.
 
-## Decisiones de producto y privacidad
+## Por qué tomé estas decisiones
 
-### Una partida corta y predecible
+### Para que el niño pueda empezar y volver
 
-Los doce niveles avanzan desde el reconocimiento de sonidos hasta la lectura inicial. Siete ejercicios por sesión hacen que cada partida tenga un principio y un final claros. Tutorial y primer reto guiado acompañan la primera entrada; la guía para familias explica qué practica cada nivel.
+Al mirar Play Console en octubre de 2026 vi que muchas personas instalaban la app, pero una parte no llegaba a abrirla y casi nadie volvía a la semana. No quise responder a eso con más avisos ni con una racha que castigara los descansos. En la 1.1 puse el botón de continuar en Inicio, añadí un repaso corto y convertí los días jugados en una semana de estrellas.
 
-### Repetir y volver sin penalizar
+### Para que la persona adulta entienda la app
 
-La Partida de hoy mezcla siete retos de los niveles ya completados. La semana de la estrella celebra los días jugados, pero no penaliza los descansos. El progreso y el álbum se guardan en el dispositivo.
+Añadí una guía para familias y una puerta para adultos antes de comprar, restaurar Premium o acceder a ciertas acciones. Así el niño puede centrarse en la actividad y el adulto encuentra la información y los controles donde los necesita.
 
-### Diseñada para menores
+### Para cuidar los datos
 
-- El juego no requiere cuenta y funciona sin conexión.
-- No hay anuncios ni SDK de analítica.
-- La compra y la restauración de Premium están detrás de una puerta para adultos.
-- El recordatorio es opcional, local y se configura desde Ajustes por un adulto.
-- La app tiene política de privacidad pública enlazada desde Google Play.
+No quería que jugar dependiera de una cuenta o de un servidor. El contenido y el audio están en la app; el progreso se guarda localmente. No añadí anuncios ni analítica. El recordatorio de la 1.1 también se programa en el propio dispositivo y lo activa un adulto desde Ajustes.
 
-## Evolución del producto
+## Qué dicen los datos
 
-### Versión 1.1 · facilitar el inicio y la vuelta
-
-La primera apertura y la retención eran los principales problemas detectados en los datos de Play Console. La 1.1 añadió un inicio con continuación directa, Partida de hoy, semana de la estrella, tutorial con dibujos, guía para familias, prueba del nivel 5 y recordatorio local.
-
-**Datos históricos de Play Console** (periodos indicados en la tabla; son dispositivos y no deben leerse como una prueba causal de que una función concreta produjo el cambio):
+Esta fue la comparación que hice con Play Console. Los periodos no son idénticos y las ventanas se solapan; por eso la tomo como orientación y no como prueba de que una función concreta causara el cambio.
 
 | Indicador | Base · 90 días a 12 oct 2026, v1.0 | Seguimiento · 6 meses a 23 dic 2026, v1.1 |
 |---|---:|---:|
-| Adquisiciones / instalaciones de dispositivos | 96 | 384 |
-| Primeros accesos | 58 (60,4 % de 96) | 274 (71,4 % de 384) |
+| Instalaciones / adquisiciones de dispositivos | 96 | 384 |
+| Primeros accesos | 58 (60,4 %) | 274 (71,4 %) |
 | Dispositivos activos al mes | 56 | 142 |
 | Retención a 7 días | 1 | 26 |
 
-La ventana de seis meses se solapa con la base de octubre y los nombres de algunas métricas de Play Console difieren. La comparación es orientativa: se contrastan proporciones dentro de cada periodo y valores de uso, no impresiones entre periodos.
+Dentro de cada periodo aumentó la proporción de instalaciones que llegaron a abrir la app. También subieron los dispositivos activos al mes y la retención a siete días. Las métricas de impresiones de ambos informes no son equivalentes, así que no las comparo entre sí.
 
-### Versión 1.2 · más formas de practicar
+## Cómo está hecha
 
-La 1.2 amplía la práctica con cuatro minijuegos independientes y una propuesta cotidiana dentro de Letra del día. Añade el Álbum explorable con las 27 letras y sus dibujos, y mantiene una partida de prueba del nivel 5.
-
-El detalle de actores, recorridos, acceso, compra y resultados esperados está en el [caso de uso 1.2.0](CASO_USO_V1.2.0.md).
-
-## Implementación
-
-| Área | Decisión |
+| Parte | Tecnología o decisión |
 |---|---|
 | App | React Native 0.86.3 · Expo SDK 57 · React 19.2 · Nueva Arquitectura |
-| Audio | `expo-audio` y caché local de MP3 |
+| Audio | `expo-audio` con caché local de MP3 |
 | Compras | `expo-iap` 6.1.1 · Google Play Billing 9.1 |
-| Recordatorio | Módulo nativo Kotlin / Swift y notificaciones locales; sin Firebase |
-| Datos | Almacenamiento en el dispositivo; sin backend |
-| Calidad | Jest; pruebas de dominio, compras, progreso y estructura del contenido |
-| Web | HTML, CSS y JavaScript estáticos desplegados en Netlify |
-| Builds | EAS Build para Android |
+| Recordatorio | Módulo nativo Kotlin / Swift y notificaciones locales, sin Firebase |
+| Datos | Guardado local; sin backend |
+| Pruebas | Jest para lógica, compras, progreso y estructura del contenido |
+| Web | HTML, CSS y JavaScript estáticos en Netlify |
+| Distribución | EAS Build para Android |
 
-### Estado técnico de Android
+En la 1.0 tuve que mantener un parche para la integración de Play Billing. En la 1.1 pasé a `expo-iap`; también cambié `expo-av` por `expo-audio` y añadí caché para que el audio estuviera listo con más rapidez.
 
-El AAB `versionCode 25` subido a Play Console todavía muestra dos recomendaciones: llamadas obsoletas de barras del sistema dentro de React Native y Material; y optimización R8 que Play asocia con AGP 9. La configuración actual activa minificación y reducción de recursos, pero eso no ha cerrado el aviso de optimización. Edge-to-edge tampoco elimina las llamadas de las dependencias.
+## Lo que queda para la siguiente versión
 
-Ambos puntos están registrados como requisito obligatorio de salida para `versionCode 26` en la [guía del repositorio privado](https://github.com/DavidsPR81/aprende-fonemas/blob/feature/v1.2.0-extras/AprendeFonemasApp/docs/GUIA_MEJORAS.md). La resolución queda pendiente hasta comprobar el análisis de Play del AAB de la siguiente versión.
+La 1.2.0 está subida a Play Console como Android `versionCode 25`. Play todavía muestra dos recomendaciones: llamadas obsoletas de barras del sistema dentro de React Native y Material, y optimización R8 asociada a AGP 9. Aunque la configuración activa minificación y reducción de recursos, el aviso sigue ahí; edge-to-edge tampoco elimina las llamadas de las dependencias.
 
-## Web del producto
+Dejé esas dos tareas como requisito para cerrar `versionCode 26`. La guía está en el [repositorio privado](https://github.com/DavidsPR81/aprende-fonemas/blob/feature/v1.2.0-extras/AprendeFonemasApp/docs/GUIA_MEJORAS.md). Daré el trabajo por cerrado cuando el AAB de prueba ya no muestre esos avisos en Play Console.
 
-La web explica cómo funciona el juego, quién puede usarlo, los niveles, los minijuegos y la privacidad; incluye capturas, demo y acceso a Google Play. Se publicó en Netlify y se revisaron metadatos, datos estructurados, sitemap y enlaces a redes.
+## La web
 
-<p align="center"><a href="web-portada.png"><img src="web-portada.png" alt="Vista de escritorio de la web de Aprende Fonemas" width="760"></a></p>
-<p align="center"><sub>Portada de la web del producto · <a href="web-movil.png">ver captura móvil</a></sub></p>
+También actualicé la [web del producto](https://aprendefonemas.netlify.app/) para explicar cómo se juega, presentar los niveles y los cuatro minijuegos, mostrar capturas y una demo, y enlazar la política de privacidad y Google Play. Revisé sus metadatos, sitemap y datos estructurados.
 
-## Aprendizajes
+<p align="center"><a href="web-portada.png"><img src="web-portada.png" alt="Captura de la web de Aprende Fonemas en escritorio" width="760"></a></p>
+<p align="center"><sub>Portada en escritorio · <a href="web-movil.png">captura en móvil</a></sub></p>
 
-- En productos infantiles, reducir fricción y dar contexto a las personas adultas forma parte del diseño del producto.
-- Los cambios de retención deben medirse con ventanas y definiciones de métricas comparables.
-- Una actualización de SDK no basta para declarar resueltas las recomendaciones de Play: hay que inspeccionar el AAB y confirmar el análisis de la tienda.
-- Las pruebas de contenido pedagógico protegen la experiencia tanto como las pruebas del código.
+## Lo que aprendí
+
+- En una app infantil, la primera partida y la explicación para las familias importan tanto como el contenido.
+- Para hablar de retención tengo que comparar periodos con cuidado y no atribuir un cambio a una sola función.
+- Subir Expo o activar una opción de Gradle no demuestra que Play haya dejado de detectar una API: tengo que revisar el AAB que se sube.
+- En una app educativa también hay que probar los ejercicios y los ejemplos, no solo el código que los muestra.
 
 ## Enlaces
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.davidspr81.aprendefonemas)
 - [Web](https://aprendefonemas.netlify.app/)
 - [Política de privacidad](https://aprendefonemas.netlify.app/privacidad)
-- [Repositorio privado de la app](https://github.com/DavidsPR81/aprende-fonemas)
+- [Repositorio privado](https://github.com/DavidsPR81/aprende-fonemas)
 - [Caso de uso 1.2.0](CASO_USO_V1.2.0.md)
 
 ## Autor
@@ -145,5 +123,3 @@ La web explica cómo funciona el juego, quién puede usarlo, los niveles, los mi
 **David Pérez Rodríguez** · Full Stack Developer Junior
 
 [Portfolio](https://david-miportfolio.netlify.app/) · [LinkedIn](https://es.linkedin.com/in/perezrodriguezdavid) · [GitHub](https://github.com/DavidsPR81) · [Contacto](mailto:aprendefonemas@gmail.com)
-
-© Aprende Fonemas · Caso de estudio de portfolio. El código y los recursos de la app no se distribuyen en este repositorio.
