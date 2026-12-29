@@ -8,6 +8,8 @@
 
 ---
 
+> **Versión 1.2.0:** subida a Google Play Console como Android versionCode 25. Play Console aún señala dos recomendaciones técnicas; su resolución queda documentada como requisito obligatorio para versionCode 26. El caso de uso y las capturas de esta versión se describen abajo.
+
 ## Contenido
 
 1. [El producto](#el-producto)
@@ -19,8 +21,9 @@
 7. [Resultados verificables](#resultados-verificables)
 8. [Versión 1.1: que vuelvan](#versión-11-que-vuelvan)
 9. [Versión 1.2: practicar de más formas](#versión-12-practicar-de-más-formas)
-10. [Lo que me llevo de este proyecto](#lo-que-me-llevo-de-este-proyecto)
-11. [Autor](#autor)
+10. [Caso de uso detallado 1.2.0](CASO_USO_V1.2.0.md)
+11. [Lo que me llevo de este proyecto](#lo-que-me-llevo-de-este-proyecto)
+12. [Autor](#autor)
 
 ---
 
@@ -141,7 +144,7 @@ En diciembre de 2026 revisé su posicionamiento: título y descripción, URL can
 | Recordatorio (v1.1) | Módulo nativo propio (Kotlin y Swift), notificación local, sin Firebase |
 | Datos | Almacenamiento local en el dispositivo, sin backend |
 | Calidad | Jest (tests de lógica y de contenido pedagógico; 971 tests en la v1.1) |
-| Builds | EAS Build · R8 activado en la v1.1 |
+| Builds | EAS Build · R8 configurado en la v1.1; Play Console sigue mostrando recomendaciones de optimización para el AAB `versionCode 25` |
 | Web | HTML y CSS estáticos en Netlify, con datos estructurados JSON-LD |
 
 ---
@@ -225,7 +228,7 @@ Las decisiones con las que empecé la versión 1.1 siguen vigentes, y después d
 - **Niveles Premium que se van abriendo** según avanza el niño: con Premium, cada nivel que aún no toca muestra «Completa el nivel N».
 - **Premium se recupera al reinstalar:** la app consulta a Google Play las compras de la cuenta del dispositivo.
 - **Mejor orden de sonidos y celebraciones.**
-- **Técnica:** Expo SDK 57 y React Native 0.86 (Nueva Arquitectura), `expo-audio` con caché, `expo-iap` 6.1.1, R8, pantalla completa de Android 15 (edge-to-edge) y 971 tests.
+- **Técnica:** Expo SDK 57 y React Native 0.86 (Nueva Arquitectura), `expo-audio` con caché, `expo-iap` 6.1.1 y 971 tests. La configuración de minificación y reducción de recursos existe, pero Play Console todavía recomienda optimización adicional con AGP 9. Play también detecta llamadas obsoletas de barras del sistema dentro de dependencias. Se documentan ambas como requisitos de `versionCode 26`; edge-to-edge activo no equivale a haber eliminado esas llamadas.
 
 ### Seguimiento de métricas
 
@@ -240,14 +243,24 @@ Los datos de «El problema, con datos: antes y ahora» son la primera comparaci�
 
 ## Versión 1.2: practicar de más formas
 
-En la 1.2.0 amplié la práctica más allá de los doce niveles. Añadí formatos que el niño puede repetir a su ritmo y propuestas para seguir jugando en casa con un adulto.
+La versión 1.2.0 amplía la práctica más allá de los doce niveles con cuatro accesos independientes en Minijuegos. Cada actividad se puede repetir a su ritmo; las propuestas de casa complementan el juego digital.
 
-- **Memory de letras:** emparejar letras y dibujos, con varios tamaños de partida.
-- **Pizarra de trazo:** recorrer con el dedo las 27 letras del abecedario.
-- **Letra del día:** escuchar un fonema, relacionarlo con una palabra y buscar en casa otra que empiece igual.
-- **Reto sin pantalla:** una idea breve para jugar oralmente en familia con objetos cotidianos.
-- **Álbum explorable:** las 27 letras y sus dibujos están disponibles; el progreso marca las letras practicadas.
-- **Premium:** el pago único queda en 2,99 €.
+| Minijuego | Actividad |
+|---|---|
+| **Abecedario (27 letras)** | Explorar las letras, escuchar sus sonidos y relacionarlas con dibujos y palabras con sílabas de colores. |
+| **Pizarra de trazo** | Trazar las letras mayúsculas y minúsculas con el dedo, sin puntuación. |
+| **Memoria de letras** | Emparejar letras con sus dibujos y escuchar el sonido asociado. |
+| **Letra del día** | Escuchar una letra, conocer una palabra y buscar en casa otra que empiece por ella. Incluye una propuesta de **Reto sin pantalla** para jugar en familia. |
+
+El Reto sin pantalla está dentro de Letra del día; no es un quinto acceso del hub. La Partida de hoy es un repaso de siete ejercicios de niveles completados y tampoco forma parte de Minijuegos. El Álbum explorable presenta las 27 letras y sus dibujos, y marca cuáles ha practicado el niño. Los niveles 1–4 y los minijuegos están disponibles gratis; el nivel 5 incluye una partida de prueba. Los niveles 5–12 se desbloquean con Premium, compra única de 2,99 €.
+
+### Capturas reales de la app
+
+![Inicio con el nuevo acceso a Minijuegos](capturas/08_inicio_minijuegos_v1.2.png)
+
+![Hub con los cuatro accesos de Minijuegos](capturas/09_hub_minijuegos_v1.2.png)
+
+Para el recorrido funcional detallado de la versión 1.2.0, incluidos los cuatro minijuegos y sus capturas, consulta el [caso de uso](CASO_USO_V1.2.0.md).
 
 ## Lo que me llevo de este proyecto
 
